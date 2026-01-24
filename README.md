@@ -1,133 +1,105 @@
-📘 Notebook 1: Superstore_Sales_Analysis.ipynb
-Exploratory Data Analysis (EDA)
+
+---
+
+## Notebook 1: Superstore_Sales_Analysis.ipynb  
+### Exploratory Data Analysis (EDA)
 
 This notebook focuses on understanding the dataset and identifying high-level patterns.
 
-Contents
+### What’s Inside
+- Data loading and inspection
+- Data cleaning and preprocessing
+- Exploration of key variables such as:
+  - Sales
+  - Profit
+  - Order quantity
+  - Customer segments
+- Visual analysis of:
+  - Overall sales and profit trends
+  - Performance by category and region
+  - Distribution of sales and profit values
 
-Importing and inspecting the dataset
+### Skills Demonstrated
+- Data cleaning and preparation
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Insight identification
 
-Cleaning and preparing the data for analysis
+### Outcome
+This notebook builds a strong analytical foundation and highlights areas that require deeper investigation.
 
-Understanding key variables such as:
+---
 
-Sales
+## Notebook 2: Superstore_Sales_Extended_Analysis.ipynb  
+### Advanced & Insight-Driven Analysis
 
-Profit
+This notebook builds on the initial analysis to derive actionable business insights.
 
-Order quantity
+### What’s Inside
+- Advanced aggregations and group-by analysis
+- Sales and profit analysis across:
+  - Regions
+  - Product categories and sub-categories
+  - Time (monthly and yearly trends)
+- Revenue vs. profitability comparison
+- Identification of:
+  - High-sales but low-profit products
+  - Strong and weak regional performance
+- Enhanced visualizations for clearer insight communication
 
-Customer segments
+### Skills Demonstrated
+- Advanced data analysis techniques
+- Business-focused analytical thinking
+- Trend and performance analysis
+- Visual storytelling with data
 
-Exploratory visualizations to analyze:
+### Outcome
+This notebook translates data into meaningful insights that could support business and strategic decision-making.
 
-Overall sales and profit trends
+---
 
-Performance by category and region
+## Project Objectives
 
-Distribution of sales and profit values
+- Understand sales and profit drivers
+- Identify trends, risks, and growth opportunities
+- Demonstrate an end-to-end data analysis workflow
+- Communicate insights effectively through visualizations
 
-Skills Demonstrated
+---
 
-Data cleaning and preprocessing
+## Tools & Technologies
 
-Exploratory Data Analysis (EDA)
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 
-Data visualization
+---
 
-Insight identification
+## Key Insights (High-Level)
 
-Outcome
+- Sales and profitability vary significantly across regions and categories
+- Some products generate high revenue but low profit margins
+- Seasonal patterns affect sales performance
+- A small subset of categories and regions contributes most of the profit
 
-This notebook establishes a strong analytical foundation, highlighting areas that require deeper investigation and guiding the direction of advanced analysis.
+(Detailed insights are documented within the notebooks.)
 
-📙 Notebook 2: Superstore_Sales_Extended_Analysis.ipynb
-Advanced & Insight-Driven Analysis
+---
 
-This notebook builds on the initial EDA to extract actionable business insights.
+## Why This Project Matters
 
-Contents
+This project demonstrates the ability to:
+- Work with real-world business data
+- Perform structured and scalable analysis
+- Apply analytical thinking to business problems
+- Communicate findings clearly and effectively
 
-Advanced aggregations and group-by analysis
+---
 
-Sales and profit analysis across:
+## Author
 
-Regions
-
-Product categories and sub-categories
-
-Time (monthly and yearly trends)
-
-Comparison of revenue vs. profitability
-
-Identification of:
-
-High-sales but low-profit products
-
-Strong and weak regional performance
-
-Enhanced visualizations for clearer storytelling
-
-Skills Demonstrated
-
-Advanced data analysis techniques
-
-Business-oriented thinking
-
-Trend and performance analysis
-
-Visual storytelling with data
-
-Outcome
-
-This notebook translates raw data into meaningful insights that could support strategic and operational business decisions.
-
-🎯 Project Objectives
-
-Understand sales and profit drivers
-
-Identify trends, risks, and growth opportunities
-
-Demonstrate end-to-end data analysis skills
-
-Communicate insights clearly through visualizations
-
-🛠️ Tools & Technologies
-
-Python
-
-Jupyter Notebook
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-📊 Key Insights (High-Level)
-
-Sales and profitability vary significantly by region and product category
-
-Some products generate high revenue but low profit margins
-
-Clear seasonality is visible in sales trends
-
-A small subset of categories and regions contributes most of the profit
-
-(Detailed findings are documented within the notebooks.)
-
-💼 Why This Project Matters
-
-This project demonstrates my ability to:
-
-Work with real-world business data
-
-Perform structured and scalable analysis
-
-Communicate insights effectively
-
-Apply analytical thinking to business problems
-
-It reflects the type of analysis commonly required in data analyst and business analyst roles.
+Akash Yadav Naresh
+GitHub: https://github.com/Aakash300
